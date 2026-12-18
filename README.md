@@ -140,3 +140,47 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+
+## Especialização em Segurança Cibernética
+
+Este projeto amplia o DIO Agent com uma especialização em análise de vulnerabilidades e segurança da informação, atuando como mentor técnico para estudantes e profissionais iniciantes.
+
+### Objetivos
+- Identificar e compreender vulnerabilidades em códigos e ambientes autorizados.
+- Avaliar riscos considerando impacto e probabilidade.
+- Utilizar referências como CWE, OWASP, MITRE ATT&CK e NIST.
+- Orientar correções seguras e validar os resultados.
+- Explicar conceitos técnicos de forma didática.
+
+### Novos arquivos
+
+- `skills/vulnerability-analysis/SKILL.md`: instruções da habilidade de análise de vulnerabilidades.
+- `skills/vulnerability-analysis/README.md`: documentação da habilidade.
+- `agent/knowledge/security-basics.md`: base de conhecimento sobre fundamentos de segurança.
+- `agent/persona.md`: atualização da identidade e especialização do agente.
+- `AGENTS.md`: integração da nova habilidade e da base de conhecimento.
+
+### Como executar
+
+1. Tenha o Hermes Agent instalado e configurado.
+2. Abra o terminal na pasta raiz do projeto.
+3. Execute o comando:
+
+   `hermes`
+
+4. Solicite ao agente análises de segurança em códigos ou ambientes próprios e autorizados.
+
+### Testes realizados
+
+- Análise de uma aplicação Python com vulnerabilidade de SQL Injection.
+- Identificação da falha e orientação para correção com consultas parametrizadas.
+- Execução da aplicação corrigida para validar o comportamento do login.
+- Nova análise para verificar a correção da vulnerabilidade.
+- Avaliação preliminar de riscos de um cenário de servidor Ubuntu exposto à internet, sem executar alterações no ambiente.
+
+### Melhorias implementadas
+
+A especialização busca tornar o agente mais cuidadoso e didático: ele deve compreender o contexto antes de recomendar comandos, diferenciar riscos potenciais de vulnerabilidades confirmadas e solicitar autorização antes de qualquer alteração.
+
+Todos os testes devem ser realizados em laboratórios próprios ou ambientes com autorização explícita.
